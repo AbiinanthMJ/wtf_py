@@ -1,0 +1,1 @@
+print("Hello, World!" if True else "Goodbye, World!")
